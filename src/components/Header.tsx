@@ -1,6 +1,6 @@
 import { Satellite, Menu } from "lucide-react";
 import { Button } from "@/components/ui/button";
-import { Sheet, SheetContent, SheetTrigger } from "@/components/ui/sheet";
+import { Satellite } from "lucide-react";
 
 const Header = () => {
   const navItems = [
@@ -27,44 +27,24 @@ const Header = () => {
             </div>
           </div>
 
-          {/* Desktop Navigation */}
-          <nav className="hidden md:flex items-center space-x-6">
+          {/* Navigation */}
+          <nav className="flex flex-wrap items-center justify-end gap-2">
             {navItems.map((item) => (
-              <a
+              <Button
                 key={item.label}
-                href={item.href}
-                className={`text-sm font-medium transition-colors hover:text-nasa-blue ${
-                  item.active ? "text-nasa-blue" : "text-white/80"
-                }`}
+                asChild
+                size="sm"
+                variant={item.active ? "default" : "ghost"}
+                className={
+                  item.active
+                    ? "bg-nasa-blue text-white hover:bg-nasa-blue/90"
+                    : "text-white/80 hover:text-white"
+                }
               >
-                {item.label}
-              </a>
+                <a href={item.href}>{item.label}</a>
+              </Button>
             ))}
           </nav>
-
-          {/* Mobile Navigation */}
-          <Sheet>
-            <SheetTrigger asChild className="md:hidden">
-              <Button variant="ghost" size="icon">
-                <Menu className="h-5 w-5 text-white" />
-              </Button>
-            </SheetTrigger>
-            <SheetContent side="right" className="bg-nasa-dark border-border">
-              <div className="flex flex-col space-y-4 mt-8">
-                {navItems.map((item) => (
-                  <a
-                    key={item.label}
-                    href={item.href}
-                    className={`text-sm font-medium transition-colors hover:text-nasa-blue ${
-                      item.active ? "text-nasa-blue" : "text-white/80"
-                    }`}
-                  >
-                    {item.label}
-                  </a>
-                ))}
-              </div>
-            </SheetContent>
-          </Sheet>
         </div>
       </div>
     </header>
