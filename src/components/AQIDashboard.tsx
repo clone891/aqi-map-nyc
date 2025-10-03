@@ -19,7 +19,7 @@ const AQIDashboard = () => {
     { name: "PM2.5", value: "25.3", unit: "μg/m³", status: "moderate" },
     { name: "O₃", value: "68", unit: "ppb", status: "good" },
     { name: "NO₂", value: "42", unit: "ppb", status: "moderate" },
-    { name: "PM10", value: "35.8", unit: "μg/m³", status: "good" }
+    { name: "SO₃", value: "35.8", unit: "μg/m³", status: "good" }
   ];
 
   const weatherData = [
