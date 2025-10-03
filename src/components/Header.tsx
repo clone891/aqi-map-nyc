@@ -32,8 +32,8 @@ const Header = () => {
               <a
                 key={item.label}
                 href={item.href}
-                className={`flex items-center justify-center gap-2 rounded-md px-3 h-9 text-sm font-medium underline transition-colors ${
-                  item.active ? "text-neutral-900" : "text-neutral-900/80 hover:text-neutral-900"
+                className={`flex items-center justify-center gap-2 rounded-md px-3 h-9 text-sm font-medium underline transition-colors hover:text-neutral-900 ${
+                  item.active ? "text-neutral-900" : "text-neutral-900/80"
                 }`}
               >
                 {item.label}
