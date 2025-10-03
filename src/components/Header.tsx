@@ -1,6 +1,6 @@
 import { Satellite, Menu } from "lucide-react";
 import { Button } from "@/components/ui/button";
-import { Satellite } from "lucide-react";
+import { Satellite as SatelliteIcon } from "lucide-react";
 
 const Header = () => {
   const navItems = [
@@ -19,7 +19,7 @@ const Header = () => {
           {/* Logo and Title */}
           <div className="flex items-center space-x-3">
             <div className="flex items-center space-x-2">
-              <Satellite className="h-8 w-8 text-nasa-blue" />
+              <SatelliteIcon className="h-8 w-8 text-nasa-blue" />
               <div>
                 <h1 className="text-xl font-bold text-white">CleanAir Forecast</h1>
                 <p className="text-xs text-nasa-light-blue">Powered by NASA TEMPO</p>
