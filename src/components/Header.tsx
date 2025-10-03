@@ -34,12 +34,12 @@ const Header = () => {
                 key={item.label}
                 asChild
                 size="sm"
-                variant={item.active ? "default" : "ghost"}
-                className={
+                variant="ghost"
+                className={`text-sm font-medium transition-colors ${
                   item.active
                     ? "bg-nasa-blue text-white hover:bg-nasa-blue/90"
                     : "text-white/80 hover:text-white"
-                }
+                }`}
               >
                 <a href={item.href}>{item.label}</a>
               </Button>
